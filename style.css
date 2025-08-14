@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f3f6;
+    margin: 0;
+    padding-top: 60px; /* to prevent navbar overlap */
+}
+
+/* Navbar */
+.navbar {
+    background-color: #2874f0;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+.nav-links a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+.nav-links a:hover,
+.nav-links a.active {
+    text-decoration: underline;
+}
+
+/* Form */
+.form-container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    width: 320px;
+    text-align: center;
+    margin: auto;
+}
+.form-container h2 {
+    color: #2874f0;
+    margin-bottom: 20px;
+}
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button {
+    background: #2874f0;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background: #0056d2;
+}
+p {
+    font-size: 14px;
+}
+a {
+    color: #2874f0;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
